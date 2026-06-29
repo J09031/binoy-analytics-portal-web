@@ -1,0 +1,35 @@
+binoy-analytics-portal-web/
+│
+├── backend/
+│   ├── app/
+│   │   ├── api/
+│   │   ├── core/
+│   │   ├── db/
+│   │   ├── models/
+│   │   ├── schemas/
+│   │   ├── services/
+│   │   ├── main.py
+│   │   └── config.py
+│   ├── requirements.txt
+│   ├── Dockerfile
+│   └── .env.example
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── routes/
+│   │   └── App.jsx
+│   ├── package.json
+│   ├── vite.config.js
+│   └── Dockerfile
+│
+├── database/
+│   ├── schema.sql
+│   └── seed.sql
+│
+├── docker-compose.yml
+├── README.md
+└── .gitignore
